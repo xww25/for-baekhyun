@@ -235,28 +235,44 @@ details.res .body a{word-break:break-all}
 .foot .inner{max-width:1200px;margin:0 auto;padding:0 28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 
 @media print{.topnav,.seg,.row-btns,.timer,.out{display:none}body{background:#fff}}
+
+.quote{font-size:15px;line-height:1.8;color:var(--ink-2);background:var(--page);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:12px 16px;margin:10px 0}
+.quote .src{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:6px}
+.quote.her{border-left-color:#c98a4b}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.vs{grid-template-columns:1fr}}
+.vs .side{background:var(--card);border:1px solid var(--hairline);border-radius:12px;padding:18px 20px}
+.vs .side .tag{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.vs .side h3{font-size:16px;margin:6px 0 8px}
+.vs .side p{font-size:14.5px;line-height:1.75;color:var(--ink-2);margin:.4em 0}
+.vs .side ul{margin:.4em 0;padding-left:18px;font-size:14.5px;line-height:1.75;color:var(--ink-2)}
+.side.warn{border-color:#e2c9a8;background:#fdf7ee}
+.side.warn .tag{color:#9a6b33}
+.check{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.check li{background:var(--page);border:1px solid var(--hairline);border-radius:10px;padding:12px 14px;font-size:14.5px;line-height:1.7;color:var(--ink-2)}
+.check li b{color:var(--ink);font-weight:700}
+.check li .me{display:block;margin-top:6px;font-size:13.5px;color:#9a5a2a}
+.big{font-size:clamp(18px,2.2vw,22px);line-height:1.6;font-weight:700;color:var(--ink)}
+.tagline{font-size:13px;color:var(--muted);font-family:var(--mono)}
 </style>
 </head>
 <body>
 
 <header class="topnav">
   <div class="inner">
-    <a class="brand" href="#top"><span class="mark"></span>给 baekhyun · 也给我</a>
+    <a class="brand" href="#top"><span class="mark"></span>给 baekhyun · 第二版</a>
     <nav class="navlinks" aria-label="章节">
-      <a href="#s1">先说清楚</a>
-      <a href="#s2">我们的循环</a>
-      <a href="#s3">两个人</a>
-      <a href="#s4">水面下</a>
-      <a href="#s5">六个坑</a>
-      <a href="#s6">做到过的</a>
-      <a href="#s7">六条约定</a>
-      <a href="#s8">每周小会</a>
-      <a href="#s9">暂停与修复</a>
-      <a href="#s10">六张卡</a>
-      <a href="#s11">四周</a>
-      <a href="#s12">研究</a>
+      <a href="#s1">那天</a>
+      <a href="#s2">她的话</a>
+      <a href="#s3">两种解释</a>
+      <a href="#s4">数据</a>
+      <a href="#s5">五件事</a>
+      <a href="#s6">道歉</a>
+      <a href="#s7">约定</a>
+      <a href="#s8">边界</a>
+      <a href="#s9">来源</a>
     </nav>
-    <a class="navcta" href="#s9">暂停卡</a>
+    <a class="navcta" href="#s6">道歉卡</a>
   </div>
 </header>
 
@@ -265,275 +281,247 @@ details.res .body a{word-break:break-all}
 
 <section class="hero">
   <div>
-    <div class="eyebrow">写给两个人 · 2026-12-15</div>
-    <h1>我们卡住的地方，<br>一起看看还能怎么走。</h1>
-    <p class="lead">不是判决书，不是道歉信，也不是“你应该怎样”的清单。是把我们俩都讨厌的那个循环摊开，找一条还能走下去的路。</p>
+    <div class="eyebrow">写给 baekhyun · 第二版 · 2026-12-15 夜</div>
+    <h1>先不解释循环了。<br>先把我说错的话，说清楚。</h1>
+    <p class="lead">第一版我写的是“我们俩的循环”。你看了，说不是那样。我回去把 12-14 的聊天记录、你 20:11 的两条消息，还有你收藏里的那些视频逐条看了一遍。这一版只做三件事：认我做的、回答你的问题、不再替你下诊断。</p>
     <div class="hero-actions">
-      <a class="btn primary" href="#s2">看我们的循环</a>
-      <a class="btn" href="#s7">先看六条约定</a>
+      <a class="btn primary" href="#s1">看那天的时间线</a>
+      <a class="btn" href="#s6">直接看道歉</a>
     </div>
     <div class="chips">
-      <span class="chip">你 · 先靠近的人</span>
-      <span class="chip">我 · 先退开的人</span>
-      <span class="chip">一个人追，一个人逃</span>
-      <span class="chip a">不是诊断，也没有谁有病</span>
+      <span class="chip">第一版：我们俩的循环</span>
+      <span class="chip a">第二版：先认我的，再说别的</span>
+      <span class="chip">不诊断她，也不诊断我</span>
     </div>
   </div>
 
   <div class="letter">
     <div class="to">baekhyun</div>
-    <p>这几天我们把“分手”说了很多遍。我也想了很多。</p>
-    <p>我发现我们好像不是“谁不爱谁”——而是有一个我们俩都不喜欢的循环，把我们推来推去：<br><strong>你越不安，我越退；我越退，你越不安。</strong></p>
-    <p>我做了这一页，想把它画出来给你看。你看一眼，觉得哪里说错了，就告诉我。</p>
-    <p>里面没有聊天统计、没有截图、没有翻旧账。也不要求你答应什么。</p>
-    <p>如果哪一页看着不舒服，就先关掉，改天再看。我们还有时间。</p>
-    <p class="sign">—— 陈升</p>
+    <p>你说得对：认真想过，不等于会改。我上一版写了一整页“我们怎么改”，却漏了最前面那一步——<strong>先为我 12-14 说的那些话道歉。</strong></p>
+    <p>你 20:11 问我：是想跟你走到最后，还是执念。我认真答了，写在第六节。不是“我会改”三个字，是具体哪几句话、以后遇到同样的事我怎么做。</p>
+    <p>你说现在不想复合，我听到了。我不催，也不拿这个页面换你和好。你看不看、什么时候看、看完回不回，都行。</p>
+    <p class="sign">—— 陈升 · 2026-12-15 夜</p>
   </div>
 </section>
 
 <section class="sec" id="s1">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">01</span><span class="sec-kicker">先说清楚</span></div>
-    <h2>我们都不是坏人</h2>
-    <p class="desc">先把最要紧的三件事放前面，后面所有的话都从这里长出来。</p>
+    <div class="row"><span class="sec-num">01</span><span class="sec-kicker">那天到底发生了什么</span></div>
+    <h2>12-14，从 13:22 到 17:43</h2>
+    <p class="desc">全是我自己聊天记录里的时间和原话，没有加工。你先看这一段——我上一版就是从这里开始写歪的。</p>
   </div>
-  <div class="grid3">
-    <div class="card">
-      <div class="k">01 · 两种怕都是真的</div>
-      <h3>你追，是怕被丢下</h3>
-      <p>我退，是怕被管住。你追一步，我退一步；我退一步，你更靠近一步。我们都很用力，只是方向刚好相反。</p>
-    </div>
-    <div class="card">
-      <div class="k">02 · 循环不是一个人</div>
-      <h3>我们都在推它</h3>
-      <p>不是谁“有问题”。是你越问，我越沉默；我越沉默，你越问。两个人都觉得自己是受害者——其实都是这台机器的发动机。</p>
-    </div>
-    <div class="card">
-      <div class="k">03 · 已经做到过</div>
-      <h3>不是从零开始</h3>
-      <p>我们谈成过一条真正的约定：“早上起来发可以，睡前不要求发。”你回了“我接受”。说明做得到，只是还没固定下来。</p>
-    </div>
+  <div class="panel">
+    <ul class="tl">
+      <li><span class="when">13:22–13:32</span><span class="what">我删了你的好友。你 13:32 还在问“<b>要不要打电话呀</b>”。</span></li>
+      <li><span class="when">14:26 / 15:52</span><span class="what">你两次发好友申请：“我是 baekhyun”。</span></li>
+      <li><span class="when">16:17</span><span class="what">我通过。你 16:37 说，愿意试着接受 AI、接受我喜欢的那些东西。</span></li>
+      <li><span class="when">16:46–16:51</span><span class="what">你说早安晚安的事。我说“早上起来发可以，睡前就不要要求发了吧”，你回“<b>我接受</b>”。这是我们谈成的。</span></li>
+      <li><span class="when">16:59</span><span class="what">你说我这次说你的方式像你以前，<b>“我很难过看你说的这些话”</b>——你说我讲过“讨人厌”“滚”“逼事多”。</span></li>
+      <li><span class="when">17:03</span><span class="what">你说“<b>那我们一起改好不好</b>”，我说“行”。</span></li>
+      <li><span class="when">17:08–17:10</span><span class="what">你说“给我道个歉呗”。我回：“<b>没有</b>”。</span></li>
+      <li><span class="when">17:11 / 17:22</span><span class="what">我：“你是不是 npd 啊”“<b>你真是 npd 啊</b>”“自己错了还不认”。</span></li>
+      <li><span class="when">17:23–17:24</span><span class="what">我：“人家说这种人见到赶紧跑”“<b>我也要跑路了</b>”“祝你幸福”。</span></li>
+      <li><span class="when">17:25–17:27</span><span class="what">你：“好好好我的问题我的问题”“不要吵架了老贝”“我的错对不起”。</span></li>
+      <li><span class="when">17:41–17:43</span><span class="what">我：“别循环了”“<b>你委屈就找下一个去</b>”“我真是受够了”。你：“我不委屈，我跟你谈，我也不想吵，我知道错了，好好谈吧”。我最后一句：“<b>半天放不出来一个屁来，还说你知道错了</b>”。</span></li>
+    </ul>
+    <div class="note">这一整段里，<b>我说了 0 次“对不起”</b>。你说的每一次“我错了”，我都接成了“你不够”。</div>
   </div>
 </section>
 
 <section class="sec" id="s2">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">02</span><span class="sec-kicker">我们的循环</span></div>
-    <h2>点一下圆圈里的数字</h2>
-    <p class="desc">六步，从“我需要你”到“你回来了”，再回到第一步。每一步下面都有“这时可以”——不是要求，是多一个选择。</p>
+    <div class="row"><span class="sec-num">02</span><span class="sec-kicker">她 20:11 说的话</span></div>
+    <h2>你的三句话，我逐条回答</h2>
+    <p class="desc">这是你今晚发来的原文。我不绕开。</p>
   </div>
-  <div class="panel">
-    <div class="cycle-wrap">
-      <div id="cycleBox"></div>
-      <div class="cycle-detail" id="cycleDetail"></div>
+  <div class="grid3">
+    <div class="card">
+      <div class="k">01 · 不接受那些话</div>
+      <h3>“那天你发的那些话我接受不了，我没有那些错”</h3>
+      <p>那些话是我说的，不是你该受的。你不接受，是对的。我不再争“谁先说的”“谁也有错”。</p>
+    </div>
+    <div class="card">
+      <div class="k">02 · 认真想过 ≠ 会改</div>
+      <h3>“认真想过也不等于会改，就像你没为那天的话给我个道歉你啥都不做”</h3>
+      <p>这句最准。我上一版写满了“我会改”，却连一句道歉都没有。所以这一版先道歉，再说别的。</p>
+    </div>
+    <div class="card">
+      <div class="k">03 · 想清楚：最后，还是执念</div>
+      <h3>“你想清楚是想跟我走到最后，还是因为执念了吗”</h3>
+      <p>我分得清：执念是“我要赢、要你低头认错”；想走到最后，是“以后怎么过”。我选后者——第六节写具体怎么过。</p>
     </div>
   </div>
-  <div class="note">心理学把这种模式叫<b style="color:var(--ink-2);font-weight:500">追—逃（pursue–withdraw）</b>。它不是“没救了”：研究说它和更低的关系满意度相关，但它是互动的模式，能被看见，也能被换掉。</div>
+  <div class="panel" style="margin-top:14px">
+    <div class="quote">“这次我不想因为哪个人道歉哪个人低头就直接和好，我们应该想想我们的关系应该怎么样到底要继续或者是什么，现在才过了一天。”<span class="src">—— baekhyun，2026-12-15 20:11</span></div>
+    <p style="font-size:14.5px;color:var(--ink-2);line-height:1.8">所以我不拿“我道歉了”换“你和好”。道歉是把我该还的还给你；关系怎么走，是另一件事，要你想清楚，也要我想清楚。</p>
+  </div>
 </section>
 
 <section class="sec" id="s3">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">03</span><span class="sec-kicker">两个人地图</span></div>
-    <h2>你在这边，我在那边</h2>
-    <p class="desc">没有谁更高，也没有谁更错。下面的话都来自我们真实说过的句子。</p>
+    <div class="row"><span class="sec-num">03</span><span class="sec-kicker">两种解释，我为什么改口</span></div>
+    <h2>第一版说“我们俩的循环”，你说不是那样</h2>
+    <p class="desc">我把你收藏和转给我的那些视频逐条看完了：金哈喽 18 条、萤窗聊回避 57 条、收藏 19 条、熊有所思那条。它们说的和第一版不一样，我把我改了什么写在这里。</p>
   </div>
-  <div class="grid2">
-    <div class="person">
-      <div class="who">
-        <div class="avatar">你</div>
-        <div><div class="name">你 · 先靠近的人</div><div class="role">敏感、很用力地爱、需要被确认</div></div>
-      </div>
-      <div class="label">你的话</div>
-      <blockquote>“我本身比较敏感，很容易胡思乱想……看不到你的回复，心里就会空空的，没有安全感。”<span class="src">10-28 16:14</span></blockquote>
-      <blockquote>“我太喜欢你了才这样的”“我想让你多陪我一点”<span class="src">10-20 11:30</span></blockquote>
-      <blockquote>“我害怕冷暴力”“我只能把窗帘拉起来哭”<span class="src">11-16 01:04–01:08</span></blockquote>
-      <div class="kv">
-        <div><b>你最需要的</b>确定：你在、你会回、我没有被丢下。</div>
-        <div><b>你最怕的</b>被忘记、被冷处理、我“不重要”。</div>
-        <div><b>你容易做的</b>追着问、哭、说“那分手吧”——其实是想叫我回来。</div>
-        <div><b>可以怎么帮你</b>给一个具体时间：“我 8 点回你”；不要突然消失。</div>
-      </div>
-      <div class="closing">你想说的，其实是：<b>“你还在吗？”</b></div>
+  <div class="vs">
+    <div class="side">
+      <div class="tag">第一版（我写的）</div>
+      <h3>“两个人都没病，是追—逃循环”</h3>
+      <ul>
+        <li>把“npd”列成第 05 个坑：贴标签</li>
+        <li>说“你追我逃，两个人都是发动机”</li>
+        <li>给的是：六条约定、每周小会、暂停卡</li>
+        <li>潜台词：各退一步就好了</li>
+      </ul>
     </div>
-    <div class="person">
-      <div class="who">
-        <div class="avatar">我</div>
-        <div><div class="name">我 · 先退开的人</div><div class="role">单线程、要空间、不擅长在压力下说话</div></div>
-      </div>
-      <div class="label">我的话</div>
-      <blockquote>“我很多次都是快睡着了又想起来给你发的”“我不想很多人做事井井有条，我一次只能干一件事”<span class="src">12-14 11:38</span></blockquote>
-      <blockquote>“因为你对我这样说多了，我就会这样对你了，下意识的”<span class="src">12-14 17:02</span></blockquote>
-      <blockquote>“那我们就好好谈吧”<span class="src">11-16 00:24</span></blockquote>
-      <div class="kv">
-        <div><b>我最需要的</b>空间：我可以先做完一件事，再回你——不代表我不爱你。</div>
-        <div><b>我最怕的</b>被管住、被考勤、做什么都不够。</div>
-        <div><b>我容易做的</b>不说话、刷手机、说重话、删好友——其实是不知道怎么让步。</div>
-        <div><b>可以怎么帮我</b>让我停一下，但我会说什么时候回来；别在我沉默时，把我判成“不在乎”。</div>
-      </div>
-      <div class="closing">我想说的，其实是：<b>“让我喘口气，我没走。”</b></div>
+    <div class="side warn">
+      <div class="tag">金哈喽 / 萤窗聊回避 / 你的收藏</div>
+      <h3>“先看模式，再谈改不改”</h3>
+      <ul>
+        <li>金哈喽：NPD 的核心是“犟”——证据摆眼前也不认，错永远在你；跟他沟通=反抗，他只要“你听话”</li>
+        <li>萤窗：回避型把“基本需求”偷换成“病态索取”，因果倒置（先把你推下水，再怪你挣扎），把你主动沟通说成“讨好”</li>
+        <li>熊有所思：你爱的不是眼前的人，是脑子里“永远不让你失望的理想工具人”</li>
+        <li>潜台词：不是你没做好，是对方的模式不接</li>
+      </ul>
     </div>
   </div>
-  <div class="note ok">这两张不是标签。没有人永远在一边——有时你也会退，我也会追。它只是我们最常站的位置。</div>
+  <div class="panel" style="margin-top:14px">
+    <h3 style="margin:0 0 8px;font-size:17px">我改了什么，没改什么</h3>
+    <ul class="check">
+      <li><b>改了：</b>不再把“npd”当贴标签的坑一笔带过。你收藏里那些视频说的“犟”“因果倒置”“偷换需求”，在 12-14 那天确实对得上：我讲事实，你回“不是你先说的吗”；我要一个道歉，你说“我没有那些错”。<span class="me">——但这是描述行为，不是诊断。</span></li>
+      <li><b>改了：</b>不再写“两个人都是发动机”。那天先删好友的是我、先骂人的是我、先贴标签的是我、先说“找下一个”的是我。<span class="me">——先认我的这一半，才有资格谈另一半。</span></li>
+      <li><b>改了：</b>把“你想清楚是想走到最后还是执念”当成真问题来答，而不是绕过去。</li>
+      <li><b>没改：</b>我不给你下“NPD”或“回避型”的诊断。金哈喽和萤窗说的是他们咨询里见到的人，不是你；你是不是，要专业的人当面看。<span class="me">——我 12-14 就是拿这个词砸你，那是我的错，不是判断。</span></li>
+      <li><b>没改：</b>“贴标签没用”这条仍然成立。但正确做法不是“你也别说我”，而是“我不说你是 NPD，我只说我看到的那几句话”。</li>
+    </ul>
+  </div>
 </section>
 
 <section class="sec" id="s4">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">04</span><span class="sec-kicker">水面上下</span></div>
-    <h2>我们吵的是“事”，痛的是“怕”</h2>
-    <p class="desc">水面上是我们说的话；水面下，是那些没说出口的。</p>
+    <div class="row"><span class="sec-num">04</span><span class="sec-kicker">我这边的事实</span></div>
+    <h2>八个月里，这些话是谁说的</h2>
+    <p class="desc">从我们 83,517 条聊天记录里数的，只算文本。我列这个不是要比谁错得多，是让你看：我说“你在循环”的时候，我自己在做什么。</p>
   </div>
-  <div class="iceberg">
-    <div class="layer">
-      <div class="lt">水面上 · 我们会说的话</div>
-      <ul>
-        <li>“你怎么又不回我消息”</li>
-        <li>“你能不能别一直问”</li>
-        <li>“那分手吧”“算了”</li>
-        <li>“你根本不在乎我”</li>
-        <li>“你天天玩 AI / 打游戏”</li>
-      </ul>
+  <div class="panel">
+    <div class="grid2">
+      <div>
+        <div class="tagline" style="margin-bottom:8px">整段关系（2026-07-17 至 12-14）</div>
+        <ul class="check">
+          <li><b>“分手”</b>：我 74 次 · 你 174 次</li>
+          <li><b>“删”</b>：我 65 次 · 你 89 次</li>
+          <li><b>“拉黑”</b>：我 17 次 · 你 37 次</li>
+          <li><b>“滚”</b>：我 13 次 · 你 48 次</li>
+          <li><b>“对不起”</b>：我 178 次 · 你 168 次</li>
+          <li><b>“我错了”</b>：我 23 次 · 你 8 次</li>
+          <li><b>“npd”</b>：我 2 次 · 你 1 次（都在 12-14）</li>
+        </ul>
+      </div>
+      <div>
+        <div class="tagline" style="margin-bottom:8px">12-14 16:17 之后（119 条）</div>
+        <ul class="check">
+          <li><b>我说的“对不起”</b>：0 次</li>
+          <li><b>你说的“对不起”</b>：1 次（17:27）</li>
+          <li><b>你说的“我接受”“好好谈吧”“我知道错了”</b>：各 1 次</li>
+          <li><b>我说的“npd”</b>：2 次</li>
+          <li><b>我说的“找下一个”“祝你幸福”</b>：各 1 次</li>
+        </ul>
+      </div>
     </div>
-    <div class="layer dim">
-      <div class="lt">水面下 · 你的心里</div>
-      <ul>
-        <li><b>“我是不是不重要了？”</b></li>
-        <li>“你不在的时候，我脑子里会自动补成‘你不要我了’”</li>
-        <li>“你说一句‘我在’，我就安心了”</li>
-        <li>“我先说分手，是怕你先走”</li>
-      </ul>
-    </div>
-    <div class="layer dim">
-      <div class="lt">水面下 · 我的心里</div>
-      <ul>
-        <li><b>“我是不是又被困住了？”</b></li>
-        <li>“我做什么都不够，干脆不说了”</li>
-        <li>“被追着的时候，我脑子是空的，只会想跑”</li>
-        <li>“我说重话，是因为我不知道怎么保护自己”</li>
-      </ul>
-    </div>
-    <div class="layer wide">
-      <div class="lt">水面下 · 我们共同的怕</div>
-      <ul>
-        <li><b>“我们是不是没有以后了？”</b>其实我们都在怕同一件事。所以每次吵完都能和好；但每次都用同一个方式，所以下次还会吵。</li>
-      </ul>
-    </div>
+    <div class="note">第一版我写“分手说了 249 次，是两个人的标点”。现在补一句：那 249 次里我占 74 次，删好友、拉黑、骂“滚”、贴“npd”的，先动手的也是我。</div>
   </div>
-  <div class="note">我们吵的从来不是“消息回没回”。是两个害怕撞到了一起。</div>
 </section>
 
 <section class="sec" id="s5">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">05</span><span class="sec-kicker">常掉进去的地方</span></div>
-    <h2>六个坑，不是六条罪状</h2>
-    <p class="desc">六个我们可以绕开的地方。每个坑下面都写了“可以换一种”。</p>
+    <div class="row"><span class="sec-num">05</span><span class="sec-kicker">我要停的</span></div>
+    <h2>不是“我们改”，是我先停这五件</h2>
+    <p class="desc">你说“认真想过也不等于会改”。所以我不写“我会对你好”，只写我具体停掉哪几个动作——这些都能被看见、被核对。</p>
   </div>
   <div class="pits">
     <div class="pit">
       <div class="n">01</div>
-      <h3>一个追，一个退</h3>
-      <div class="what">你越问，我越沉默；我越沉默，你越问。两个人都觉得自己是受害者，其实都是这个循环的发动机。</div>
-      <div class="fix"><b>换一种</b>　追的人说“我需要一个时间点”，退的人说“我几点回来”。</div>
+      <h3>拿“分手 / 删好友 / 拉黑”当武器</h3>
+      <div class="what">气头上说“分了吧”“祝你幸福”“你找下一个去”，或者直接删、拉黑。说完我当没事，你那边是真的被丢下一次。</div>
+      <div class="fix"><b>停掉：</b>这两个词和这两个动作，吵架时都不做。要说也等白天、当面说。</div>
     </div>
     <div class="pit">
       <div class="n">02</div>
-      <h3>把“分手”“删好友”当武器</h3>
-      <div class="what">我们俩都说过分手，也都在气头上删过、拉黑过。说的人想被留住，听的人却会当真。</div>
-      <div class="fix"><b>换一种</b>　气头上不说这两个词。真的想谈，约白天，坐下来说。</div>
+      <h3>骂人、说重话</h3>
+      <div class="what">“讨人厌”“逼事多”“半天放不出来一个屁”——这些话是我说的，不是“气话”两个字能抵的。</div>
+      <div class="fix"><b>停掉：</b>不评价你这个人，只说“我刚才被哪句话刺到了”。</div>
     </div>
     <div class="pit">
       <div class="n">03</div>
-      <h3>深夜开战</h3>
-      <div class="what">很多次大吵都在 11 点以后。那时候人累了，情绪最大，理智最小，说出来的话第二天自己也会后悔。</div>
-      <div class="fix"><b>换一种</b>　11 点以后不聊关系里的大事。想说的先记下来，第二天白天说。</div>
+      <h3>贴标签</h3>
+      <div class="what">“你是不是 npd”“你真是 npd”——拿一个我都没搞懂的心理词，给你的行为定性，然后说“我要跑路了”。</div>
+      <div class="fix"><b>停掉：</b>不说任何病名、类型名。只说具体那一句话、那一个动作。</div>
     </div>
     <div class="pit">
       <div class="n">04</div>
-      <h3>只认错，不“修”</h3>
-      <div class="what">我们说过很多次对不起，但很少有一次说清“下次遇到这个，我们怎么办”。所以同一个问题会一直回来。</div>
-      <div class="fix"><b>换一种</b>　吵完 24 小时内，做一次“修复对话”（第 09 节，四句话）。</div>
+      <h3>要你道歉，自己不说</h3>
+      <div class="what">17:08 你要我道个歉，我说“没有”。下一句就开始审你。你 17:27 说“我的错对不起”，我 17:43 还回你“还说你知道错了”。</div>
+      <div class="fix"><b>停掉：</b>我错的地方，我先说“对不起”，不要求你先低头。</div>
     </div>
     <div class="pit">
       <div class="n">05</div>
-      <h3>贴标签</h3>
-      <div class="what">“npd”“你冷暴力”“你就是不在乎我”“你作”——标签只会让对面更想证明自己没错。</div>
-      <div class="fix"><b>换一种</b>　说“你刚刚那句话让我觉得自己被丢下了”，而不是“你就是那种人”。</div>
+      <h3>逼你当场给答案</h3>
+      <div class="what">“我们一起改嘛”“你今天有没有想我”——你刚通过好友 20 分钟，我就开始要态度。萤窗第 54 条说的就是：越急着要答案，对面越想躲。</div>
+      <div class="fix"><b>停掉：</b>给你时间。你说了“现在不想复合”，我就等到你想说为止，不追问。</div>
     </div>
     <div class="pit">
       <div class="n">06</div>
-      <h3>各说各的语言</h3>
-      <div class="what">你要的是：一条晚安的确认、一句“我在”；我要的是：被允许有自己的时间，不被当成不在乎。</div>
-      <div class="fix"><b>换一种</b>　各写 3 件“最容易被什么打动的小事”，交换看——把“你给的方式”和“她收的方式”对齐。</div>
+      <h3>拿“循环”“共责”替你开脱，也替我开脱</h3>
+      <div class="what">第一版把两个人的问题摆成对称的，看起来公平，其实是把我骂人、删人、贴标签，稀释成“我们都在推这台机器”。</div>
+      <div class="fix"><b>停掉：</b>我的部分我认全，你的部分你自己说；我不替你定义，也不替我减刑。</div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="s6">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">06</span><span class="sec-kicker">已经做到过的</span></div>
-    <h2>最难的那一步，我们成功过</h2>
-    <p class="desc">不是从零开始。下面这些，都是真的发生过的。</p>
+    <div class="row"><span class="sec-num">06</span><span class="sec-kicker">道歉卡 · 可改可复制</span></div>
+    <h2>我想对你说的三句话</h2>
+    <p class="desc">下面三句是草稿，你可以直接发，也可以改成你自己的话。第二句是你问的那个问题——想走到最后，还是执念。</p>
   </div>
-  <div class="panel">
-    <ul class="tl">
-      <li><span class="when">10-28</span><span class="what"><b>你写过两段很长的话，</b>把自己为什么不安讲得清清楚楚：“我本身比较敏感，很容易胡思乱想……只是看不到你的回复，心里就会空空的。”</span></li>
-      <li><span class="when">11-16</span><span class="what"><b>我在最难的时候说过“那我们就好好谈吧”</b>——那晚吵到凌晨一点多，我们最后还是和好了。</span></li>
-      <li><span class="when">12-14 16:37</span><span class="what"><b>你说“我会试着去接受它”</b>——关于 AI 和我的兴趣。你把我生活的一部分，放进了你的世界。</span></li>
-      <li><span class="when">12-14 16:49</span><span class="what"><b>我们谈成过一条真正的约定：</b>“早上起来发可以；睡前不要求发。”你回“我接受”。</span></li>
-      <li><span class="when">12-14 17:03</span><span class="what"><b>你说“那我们一起改好不好”，我说“行”。</b></span></li>
-    </ul>
+  <div class="tool">
+    <h3>① 道歉（只认我的）</h3>
+    <div class="sub">不解释、不比较、不加“但是”。</div>
+    <div class="field"><label for="a1">我说错的话（可改）</label><textarea id="a1" rows="3" style="width:100%;font:inherit;font-size:14.5px;line-height:1.7;padding:10px 12px;border:1px solid var(--hairline-strong);border-radius:8px;background:var(--page);color:var(--ink)">对不起。那天我说你是 npd、说你讨人厌、让你滚、说你逼事多、让你找下一个、说“祝你幸福”——这些话是我说的，是我错了。你那天一直在道歉，是我没接住。我不拿“你也说过”来抵，也不说“是你逼我的”。</textarea></div>
+    <h3 style="margin-top:18px">② 回答你的问题</h3>
+    <div class="field"><label for="a2">想走到最后，还是执念（可改）</label><textarea id="a2" rows="3" style="width:100%;font:inherit;font-size:14.5px;line-height:1.7;padding:10px 12px;border:1px solid var(--hairline-strong);border-radius:8px;background:var(--page);color:var(--ink)">你说认真想过不等于会改，这话我认，所以我不说“我会改”了。你问我是想走到最后还是执念——我想清楚了，是前者。执念是想赢、想让你低头认错；我想的是以后的日子怎么过。</textarea></div>
+    <h3 style="margin-top:18px">③ 接受你现在的状态</h3>
+    <div class="field"><label for="a3">不催、不逼（可改）</label><textarea id="a3" rows="3" style="width:100%;font:inherit;font-size:14.5px;line-height:1.7;padding:10px 12px;border:1px solid var(--hairline-strong);border-radius:8px;background:var(--page);color:var(--ink)">你说现在不想复合，我听到了，我不催你，也不拿那个链接逼你看。我能先做的：不再用分手、删好友、拉黑处理情绪；不骂人、不给你贴标签；要暂停就明说几分钟，不玩消失。你不用现在信，也不用现在回答我。</textarea></div>
+    <div class="row-btns">
+      <button class="btn primary" id="aGen">生成三条</button>
+      <button class="btn" id="aCopy">复制</button>
+    </div>
+    <div class="out" id="aOut"></div>
+    <div class="note">发完就停。她回“再说吧”“我需要时间”，只回一句：“好，你慢慢想，我不催。需要我的时候我在。”</div>
   </div>
-  <div class="note ok">最难的那一步——坐下来谈成一条——我们已经成功过一次。接下来只是把它固定下来。</div>
 </section>
 
 <section class="sec" id="s7">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">07</span><span class="sec-kicker">六条可以试的约定</span></div>
-    <h2>不是新的考试</h2>
-    <p class="desc">点一下就打勾（保存在这台设备上）。不用一次全做到；哪条觉得做不到，我们可以一起改。</p>
+    <div class="row"><span class="sec-num">07</span><span class="sec-kicker">如果还有下一次</span></div>
+    <h2>不靠保证，靠这几条能核对的事</h2>
+    <p class="desc">点一下就打勾（存在这台设备上）。不用一次全做到；哪条觉得做不到，可以一起改。它们不是“考试”，是我给自己的刹车。</p>
   </div>
   <div class="panel">
     <ul class="pact" id="pact">
-      <li><label><input type="checkbox" data-k="p1"><span class="n">生气的时候，不说“分手”<span class="why">真的想谈，约一个白天，坐下来说 10 分钟。</span></span></label></li>
+      <li><label><input type="checkbox" data-k="p1"><span class="n">吵架时，不说“分手”“找下一个”“祝你幸福”<span class="why">真的想谈，约白天，坐下来说 10 分钟。</span></span></label></li>
       <li><label><input type="checkbox" data-k="p2"><span class="n">再生气，也不删好友、不拉黑<span class="why">先放下手机 20 分钟，比删人有用。</span></span></label></li>
-      <li><label><input type="checkbox" data-k="p3"><span class="n">不骂人——不骂对方，也不骂自己<span class="why">“你妈”“傻逼”“我真不是人”都不说。</span></span></label></li>
-      <li><label><input type="checkbox" data-k="p4"><span class="n">晚上 11 点以后，不聊关系里的大事<span class="why">想说的记下来，第二天白天说。</span></span></label></li>
-      <li><label><input type="checkbox" data-k="p5"><span class="n">情绪上来时，可以说“我需要暂停一下，X 分钟后找你”<span class="why">有交代的暂停，不是消失。</span></span></label></li>
-      <li><label><input type="checkbox" data-k="p6"><span class="n">每周找一个白天，10 分钟，聊一聊这一周<span class="why">只聊这一周，不翻旧账。</span></span></label></li>
+      <li><label><input type="checkbox" data-k="p3"><span class="n">不骂人，也不贴任何病名/类型名<span class="why">“npd”“回避型”“冷暴力”——都不说。只说具体那一句话。</span></span></label></li>
+      <li><label><input type="checkbox" data-k="p4"><span class="n">我错的地方，我先说“对不起”<span class="why">不要求你先低头，不拿“你也说过”来抵。</span></span></label></li>
+      <li><label><input type="checkbox" data-k="p5"><span class="n">要暂停，就明说“我需要 X 分钟，几点回来”<span class="why">有交代的暂停，不是消失。</span></span></label></li>
+      <li><label><input type="checkbox" data-k="p6"><span class="n">晚上 11 点以后，不聊关系里的大事<span class="why">想说的记下来，第二天白天说。</span></span></label></li>
     </ul>
     <div class="note">这不是“谁破线谁就输”。它只是把“下次可以怎么做”先写下来。</div>
   </div>
-</section>
 
-<section class="sec" id="s8">
-  <div class="sec-head">
-    <div class="row"><span class="sec-num">08</span><span class="sec-kicker">每周十分钟的小会</span></div>
-    <h2>四个问题，轮着说</h2>
-    <p class="desc">白天，手机放下，不超过 10 分钟。规则：只说这一周；不打断；不在这 10 分钟里吵；最后只定“一件小事”。</p>
-  </div>
-  <div class="tool">
-    <h3>填一填，生成我们的本周小结</h3>
-    <div class="sub">填完点生成，再复制发给对方，或者念给对方听。</div>
-    <div class="field"><label for="m1">1. 这周，你做了什么让我觉得被爱？</label><input type="text" id="m1" placeholder="例如：周三晚上你主动问我今天累不累"></div>
-    <div class="field"><label for="m2">2. 这周，有哪一刻你不太舒服？（各说 1 件，具体到一句话或一个时刻）</label><input type="text" id="m2" placeholder="例如：昨天我回“嗯”的时候，你觉得自己被敷衍了"></div>
-    <div class="field"><label for="m3">3. 下周，我能为你做的一件小事是……（各说 1 件，越小越能做到越好）</label><input type="text" id="m3" placeholder="例如：睡前发一句晚安；或者：你忙的时候我 8 点再问"></div>
-    <div class="field"><label for="m4">4. 下周想一起做的一件事</label><input type="text" id="m4" placeholder="例如：周六一起看一部电影"></div>
-    <div class="row-btns">
-      <button class="btn primary" id="mGen">生成我们的本周小结</button>
-      <button class="btn" id="mCopy">复制</button>
-    </div>
-    <div class="out" id="mOut"></div>
-  </div>
-</section>
-
-<section class="sec" id="s9">
-  <div class="sec-head">
-    <div class="row"><span class="sec-num">09</span><span class="sec-kicker">暂停卡 · 修复对话</span></div>
-    <h2>情绪上来时，先暂停；吵完之后，修一下</h2>
-    <p class="desc">第一张：此刻用。第二张：吵完 24 小时内、白天、10 分钟用。</p>
-  </div>
-  <div class="tool">
-    <h3>① 暂停卡</h3>
-    <div class="sub">选一个时间，生成一句可以直接发的话。</div>
+  <div class="tool" style="margin-top:14px">
+    <h3>暂停卡</h3>
+    <div class="sub">情绪上来时，选一个时间，生成一句可以直接发的话。</div>
     <div class="seg" id="pauseSeg" role="group" aria-label="暂停时长">
       <button data-min="10">10 分钟</button>
       <button data-min="20" class="on">20 分钟</button>
@@ -554,164 +542,85 @@ details.res .body a{word-break:break-all}
       <button class="btn" id="tReset">重置</button>
     </div>
   </div>
+</section>
 
-  <div class="tool">
-    <h3>② 修复对话</h3>
-    <div class="sub">不是“和好”，是把刚才那件事修一下。四句填完，可以发给对方或念给对方听。</div>
-    <div class="field"><label for="r1">1. 我刚才哪里让你难受？（只说自己的行为）</label><input type="text" id="r1" placeholder="刚才我说了“你随便”之后就沉默了……"></div>
-    <div class="field"><label for="r2">2. 我听懂你怕的是什么了</label><input type="text" id="r2" placeholder="你不是在管我，你是怕我又突然消失，对不对？"></div>
-    <div class="field"><label for="r3">3. 下一次我可以做的一件小事</label><input type="text" id="r3" placeholder="下次我要忙，我先跟你说一句“我 8 点回你”，然后再去做事。"></div>
-    <div class="field"><label for="r4">4. 如果我做不到，我会怎么提前说？</label><input type="text" id="r4" placeholder="如果那天太累忘了，我会事后补一句，不是不管你。"></div>
-    <div class="row-btns">
-      <button class="btn primary" id="rGen">生成修复对话</button>
-      <button class="btn" id="rCopy">复制</button>
+<section class="sec" id="s8">
+  <div class="sec-head">
+    <div class="row"><span class="sec-num">08</span><span class="sec-kicker">边界</span></div>
+    <h2>哪些是视频说的，哪些只是我的判断</h2>
+    <p class="desc">金哈喽和萤窗聊回避都是情感博主，不是给你看病的医生。我把边界写清楚，免得我又拿他们的话当刀。</p>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <div class="k">视频里说的（我照做）</div>
+      <h3>行为层面，可以核对</h3>
+      <p>“犟”：证据摆眼前也不认；“因果倒置”：先冷着，再怪你着急；“偷换需求”：把“回个消息”说成“控制我”；“贴标签”：拿病名压人。这些是描述，不是诊断。</p>
     </div>
-    <div class="out" id="rOut"></div>
+    <div class="card">
+      <div class="k">视频里没说的（我不跟）</div>
+      <h3>“改不了”“只能跑”是他们的结论</h3>
+      <p>金哈喽说 NPD 改不了、只能忍或跑；萤窗说“情绪越稳定越不被当回事”“激发他的焦虑”。这些是他们的经验，不是对每个人的判决。我们之间的事，只有我们俩知道。</p>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <h3 style="margin:0 0 8px;font-size:17px">什么时候该找外面的人</h3>
+    <p style="font-size:14.5px;line-height:1.8;color:var(--ink-2)">如果出现控制不住想伤害自己或对方、连续多日睡不着或吃不下、哭到停不下来——直接去医院精神科 / 心理科，或拨打当地心理援助热线（全国心理援助热线 <b>12356</b>，以当地公布为准）。<br>如果两个人还想努力但总在原地打转，可以一起去找做伴侣咨询的咨询师。是不是 NPD、是不是回避型，只有专业评估能说，不靠一页纸、不靠抖音。</p>
   </div>
 </section>
 
-<section class="sec" id="s10">
+<section class="sec" id="s9">
   <div class="sec-head">
-    <div class="row"><span class="sec-num">10</span><span class="sec-kicker">情绪上来时的六张卡</span></div>
-    <h2>给自己多一个选择</h2>
-    <p class="desc">来自 DBT（辩证行为疗法），两个人一起用。不是“忍”，是在情绪最猛的那 30 秒里，多一个动作。</p>
-  </div>
-  <div class="skills">
-    <div class="skill">
-      <div class="abbr">STOP</div><div class="cn">先停下来</div>
-      <p>Stop：别立刻回。Take a step back：退一步。Observe：看看发生了什么。Proceed mindfully：想清楚再行动。</p>
-      <div class="use">用在：你想发“分手”“删好友”的那一刻。</div>
-    </div>
-    <div class="skill">
-      <div class="abbr">TIPP</div><div class="cn">给身体降温</div>
-      <p>冷水敷脸、冰水握拳 30 秒、慢慢呼气、快走 5 分钟——把身体从“战斗模式”里拉出来。</p>
-      <div class="use">用在：心跳加速、手抖、想哭想骂时。</div>
-    </div>
-    <div class="skill">
-      <div class="abbr">Check the Facts</div><div class="cn">核对事实</div>
-      <p>“他没回消息”是事实；“他不在乎我”是解读。问一句：还有没有别的可能？</p>
-      <div class="use">用在：“你不爱我了”冒出来时。</div>
-    </div>
-    <div class="skill">
-      <div class="abbr">DEAR MAN</div><div class="cn">好好提要求</div>
-      <p>说事实 → 说感受 → 说需求 → 说好处；别被带偏；可以商量。</p>
-      <div class="use">用在：想说“你能不能早点回我”时。</div>
-    </div>
-    <div class="skill">
-      <div class="abbr">GIVE</div><div class="cn">保护关系</div>
-      <p>温和一点、认真听、先认可对方的感受、语气轻松一点。</p>
-      <div class="use">用在：吵架时不想把对方推走。</div>
-    </div>
-    <div class="skill">
-      <div class="abbr">FAST</div><div class="cn">保住自尊</div>
-      <p>公平、不过度道歉、守住底线、不夸大。</p>
-      <div class="use">用在：被逼到想骂人、想说狠话时。</div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="s11">
-  <div class="sec-head">
-    <div class="row"><span class="sec-num">11</span><span class="sec-kicker">接下来四周</span></div>
-    <h2>慢慢来，不是治病</h2>
-    <p class="desc">每周只做几件小事。四周后回头看，再决定继续、调整、还是需要外援。</p>
-  </div>
-  <div class="weeks">
-    <div class="week">
-      <div class="w">第 1 周</div><h3>先停火</h3>
-      <ul><li>把第 07 节的约定读一遍，挑三条先试</li><li>11 点后不聊大事</li><li>做一次 10 分钟小会</li></ul>
-    </div>
-    <div class="week">
-      <div class="w">第 2 周</div><h3>换说法</h3>
-      <ul><li>你的说法：“我有点慌”而不是“你根本不在乎我”</li><li>我的说法：“我 8 点回你”而不是沉默</li><li>每晚睡前 1 分钟：今天一件小事</li></ul>
-    </div>
-    <div class="week">
-      <div class="w">第 3 周</div><h3>看循环</h3>
-      <ul><li>一起读一遍第 02 节，各认领一半</li><li>吵完 24 小时内做一次修复对话</li><li>把 AI / 抖音 / 晚安 / 异性 / 钱分开，一周只谈一个</li></ul>
-    </div>
-    <div class="week">
-      <div class="w">第 4 周</div><h3>回头看</h3>
-      <ul><li>这四周，约定守住了几条？</li><li>吵完多久能和好？</li><li>决定：继续 / 调整 / 还是需要外援</li></ul>
-    </div>
-  </div>
-  <div class="note">如果发现有些旧模式怎么也转不出来——那不是“我们不合适”，是可能需要外面的人帮一把（第 13 节）。</div>
-</section>
-
-<section class="sec" id="s12">
-  <div class="sec-head">
-    <div class="row"><span class="sec-num">12</span><span class="sec-kicker">别人研究出来的事</span></div>
-    <h2>这些方法不是我们瞎想的</h2>
-    <p class="desc">点开看每一条的出处。都是公开的研究或临床方法。</p>
+    <div class="row"><span class="sec-num">09</span><span class="sec-kicker">这一版的依据</span></div>
+    <h2>我看了什么，才改成这样</h2>
+    <p class="desc">都在这台电脑里，能点开核对。</p>
   </div>
   <details class="res">
-    <summary>“追—逃”是最常见的伴侣循环之一，而且能改</summary>
-    <div class="body">Schrodt、Witt 和 Shimkowski 2014 年汇总了多篇研究：这种“一方追着要解决、一方退开不谈”的模式，和更低的关系满意度、更差的沟通结果相关。关键结论不是“没救了”，而是它是<b>可以识别、也可以被替换</b>的互动方式。<br><a href="https://doi.org/10.1080/03637751.2013.813632" target="_blank" rel="noopener">doi.org/10.1080/03637751.2013.813632</a></div>
+    <summary>金哈喽 · 主页 18 条（全部转写）</summary>
+    <div class="body">重点看了：《和 NPD 在一起到底怎么破局》（四问：贷款一个亿 / 当舔狗 / 当机器人 / 把命给他，能不能改）、《怎么判断 npd》（核心是“犟”）、《NPD 为什么无法沟通》、《在 NPD 眼里解决问题的方式只有一个，你听话》、《NPD 回吸的三种方式》、《不要在有毒的关系里考验自己的意志力》。<br><span class="tagline">来源：D:/KnowledgeBase/raw/视频字幕/抖音20261215 金哈喽 主页18条 逐字稿/01-逐字稿.md</span></div>
   </details>
   <details class="res">
-    <summary>会吵架的伴侣也会吵；区别是他们“会修”</summary>
-    <div class="body">Gottman 研究过很多对伴侣，发现关系好的也会闹矛盾。区别在于：他们更常做<b>“修复尝试”</b>——一个玩笑、一句“等等，我们别这样”、一个伸手。修复不需要漂亮，有用就行。<br><a href="https://www.gottman.com/blog/repair-secret-weapon-emotionally-connected-couples/" target="_blank" rel="noopener">gottman.com · Repair is the Secret Weapon</a></div>
+    <summary>萤窗聊回避 · 主页 57 条（全部转写）</summary>
+    <div class="body">重点看了：第 05 条《回避型认为我的逃避都是被伴侣逼的》（三招：偷换需求 / 因果倒置 / 把主动沟通贬低成讨好）、第 12 条《高敏感低共情》、第 23 条《非常不建议把回避型当成终身伴侣》、第 35 条《你情绪越稳定，回避型越不把你当回事》、第 54 条《先不要着急去解决你们之间的问题》。<br><span class="tagline">来源：D:/KnowledgeBase/raw/视频字幕/抖音20261215 萤窗聊回避 主页57条 逐字稿/01-逐字稿.md</span></div>
   </details>
   <details class="res">
-    <summary>每周一次“关系例会”，比天天争论有用</summary>
-    <div class="body">Gottman 提出的 State of the Union meeting：每周固定找一个时间，专门聊“这一周什么好、什么需要调整”。固定的时间会让其他时候的摩擦变小——因为知道“这件事会在例会上说”。<br><a href="https://www.gottman.com/blog/how-to-have-a-state-of-the-union-meeting/" target="_blank" rel="noopener">gottman.com · How to Have a State of the Union Meeting</a></div>
+    <summary>你收藏的 19 条 + 熊有所思新视频</summary>
+    <div class="body">熊有所思《你爱的是眼前这个人，还是你希望对方变成的样子？》：单向投射、投射性认同、允许对方没秒回。<br>薯薯啊《回避型责任转移陷阱》：把感受翻译成对你的否定、问题揭露者=制造者。<br>老冯《高需求=高要求》：把需求变要求=利己。<br><span class="tagline">来源：D:/KnowledgeBase/raw/视频字幕/抖音20261215 收藏19条 逐字稿/01-逐字稿.md</span></div>
   </details>
   <details class="res">
-    <summary>EFT：把“你追我逃”变成两个人讲出“我其实在怕什么”</summary>
-    <div class="body">情绪焦点疗法（EFT）认为，吵架底下是依恋问题：我是不是可及、你会不会回应、我重不重要。它的做法不是教话术，而是让两个人在安全的环境里把害怕说出来——恐惧被看见，循环就松了。<br><a href="https://iceeft.com/what-is-hold-me-tight/" target="_blank" rel="noopener">iceeft.com · What is Hold Me Tight</a></div>
+    <summary>研究怎么说（第一版就引的）</summary>
+    <div class="body">追—逃模式与更低关系满意度相关，但它是互动模式，可识别可替换（Schrodt, Witt &amp; Shimkowski 2014, doi:10.1080/03637751.2013.813632）。<br>依恋是连续维度，不是四个盒子（Rodriguez, Coy &amp; Hadden 2020, doi:10.1177/0265407520975858）。<br>“narcissistic abuse”是社交媒体流行叙事，有研究讨论它对求助者的帮助与妨碍（Br J Psychother 2025, doi:10.1111/bjp.12976）。<br><span class="tagline">详见 D:/新建文件夹 (2)/cs全量/全量复盘_20261215.md 第 10 节</span></div>
   </details>
-  <details class="res">
-    <summary>DBT：情绪最猛的那几分钟，是可以练的</summary>
-    <div class="body">辩证行为疗法（DBT）训练四块：痛苦耐受、情绪调节、人际效能、正念。Cristea 等 2017 年在 <i>JAMA Psychiatry</i> 的元分析（33 项试验、2,256 人）发现，针对边缘型人格特征的心理治疗总体上有效，DBT 是其中研究最多的之一。<br><a href="https://doi.org/10.1001/jamapsychiatry.2016.4287" target="_blank" rel="noopener">doi.org/10.1001/jamapsychiatry.2016.4287</a></div>
-  </details>
-  <div class="note">这些都是公开研究，不是诊断；具体适不适合谁，需要专业的人当面看。</div>
-</section>
-
-<section class="sec" id="s13">
-  <div class="sec-head">
-    <div class="row"><span class="sec-num">13</span><span class="sec-kicker">边界</span></div>
-    <h2>什么时候该找外面的人帮忙</h2>
-  </div>
-  <div class="panel">
-    <ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;color:var(--ink-2)">
-      <li><b style="color:var(--ink);font-weight:500">不是谁有“病”。</b>这页里所有的话都是行为层面的描述。心理问题需要精神科医生或心理科专业评估，不能靠一页纸判断。</li>
-      <li><b style="color:var(--ink);font-weight:500">如果出现这些情况：</b>控制不住地想伤害自己或对方、连续多日睡不着或吃不下、哭到停不下来、觉得自己撑不住——请直接去医院精神科 / 心理科，或拨打当地心理援助热线（全国心理援助热线 <b style="color:var(--ink);font-weight:500">12356</b>，以当地公布为准）。</li>
-      <li><b style="color:var(--ink);font-weight:500">如果两个人都想努力但总在原地打转：</b>可以一起去找做伴侣咨询（如 EFT 取向）的咨询师。不是最后一步，是中场休息。</li>
-    </ul>
-    <div class="note">如果只有一个人改、另一个人不动，循环还是会回来；所以这件事得两个人一起。</div>
-  </div>
 </section>
 
 <section class="sec">
   <div class="cta">
     <div class="k">最后</div>
-    <h2>我们不用今晚就决定以后</h2>
-    <p>今晚先做到一件小事就好：<b>不删、不跑、不说过分的话</b>。明天白天，我们再把这页翻开，从第 07 节挑一条试试。</p>
-    <p style="margin-top:12px">如果愿意，回我一句：<b>“先试试第 ___ 条。”</b></p>
+    <h2>我不需要你今晚回答我</h2>
+    <p>你说现在不想复合，我听到了。我先做到上面那五条，你什么时候想谈，我都在。</p>
+    <p>如果你愿意，回我一句就行：<b>“我看到了。”</b></p>
     <div class="actions">
-      <a class="btn primary" href="#s7">去挑一条约定</a>
-      <a class="btn ghost" href="#s9">我想先暂停</a>
+      <a class="btn primary" href="#s6">再看一眼道歉卡</a>
+      <a class="btn" href="#s5">看我要停的五件事</a>
     </div>
-    <div class="sig">—— 陈升 · 2026-12-15</div>
+    <div class="sig">—— 陈升 · 2026-12-15 夜 · 第二版</div>
   </div>
 </section>
 
 </div>
 </main>
 
-<footer class="foot">
+<div class="foot">
   <div class="inner">
-    <div>写给两个人 · 2026-12-15</div>
-    <div>本页是行为层面的整理与信息，不构成医疗或心理诊断</div>
+    <span>写给两个人 · 第二版 · 2026-12-15</span>
+    <span>本页是行为层面的整理与信息，不构成医疗或心理诊断</span>
   </div>
-</footer>
+</div>
 
 <script>
 (function(){
   "use strict";
-
   function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
-
   function copyText(txt,btn){
     function done(ok){
       if(!btn)return;
@@ -733,137 +642,25 @@ details.res .body a{word-break:break-all}
     }else{ fallback(); }
   }
 
-  /* 循环图：浅色纸面，accent 只标记当前节点 */
+  /* 约定打勾 */
   (function(){
-    var steps=[
-      {t:'我需要一点确认', who:'你 · 先靠近的人',
-       p:'你发消息、问“你在干嘛”、想要一句回复或者一句晚安。不是查岗——是在确认“我还在你心里”。',
-       try:'把需要说具体：“我现在有点慌，你回我一句就行。”'},
-      {t:'我刚好在忙 / 累了', who:'我 · 先退开的人',
-       p:'我回得短、回得慢，或者干脆没回（在上课、在做事、在打游戏）。不是不在乎——是我一次只能顾一件事。',
-       try:'先说一句“我看到了，8 点认真回你”，而不是不回。'},
-      {t:'“他是不是不要我了”', who:'你 · 不安变成恐慌',
-       p:'等待的时间被脑子自动补成最坏的解释。你开始追问、哭、说狠话、提分手——其实是想让我快点回来。',
-       try:'先停一下，对自己说“我在慌，不等于他要走”。再说“我现在很慌，我们 10 分钟后好好说”。'},
-      {t:'“又来了，我喘不过气”', who:'我 · 更想退',
-       p:'被追着的时候，我的脑子是空的，只想离开。于是更冷、更沉默，甚至想删好友——我以为退开就能不吵。',
-       try:'说“我需要 20 分钟，不是不要你。8 点我回来”。'},
-      {t:'“我受够了”', who:'我 · 退到墙角，爆发',
-       p:'退无可退的时候，我会说出最重的那些话：“我们不合适”“赶紧分”“你讨人厌”，或者删好友、贴标签。那是我最后的一层防御，不是真心话。',
-       try:'先放下手机，离开屏幕。“我怕我说出收不回的话，等会儿再谈。”'},
-      {t:'“别走”', who:'你 · 回来求和',
-       p:'你发好友申请、认错、说“我错了，好好谈吧”。我通过了，我们和好了——但刚才那件事没有真的被解决，所以下次还会回来。',
-       try:'和好之前，花 10 分钟做一次第 09 节的“修复对话”。'}
-    ];
-    var box=document.getElementById('cycleBox');
-    var detail=document.getElementById('cycleDetail');
-    var ns='http://www.w3.org/2000/svg';
-    var W=560,H=600,cx=280,cy=300,R=150,NR=R+66;
-    var ACC='#5e6ad2', INK='#1f1b16', MUT='#7b7266', LINE='#ddd5c8', CARD='#fdfbf7';
-    var svg=document.createElementNS(ns,'svg');
-    svg.setAttribute('viewBox','0 0 '+W+' '+H);
-    svg.setAttribute('role','img');
-    svg.setAttribute('aria-label','追—逃循环示意图');
-    function mk(tag,attrs){var e=document.createElementNS(ns,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);svg.appendChild(e);return e}
-
-    var defs=document.createElementNS(ns,'defs');
-    var m=document.createElementNS(ns,'marker');
-    m.setAttribute('id','arr');m.setAttribute('markerWidth','8');m.setAttribute('markerHeight','8');
-    m.setAttribute('refX','6');m.setAttribute('refY','3');m.setAttribute('orient','auto');
-    var mp=document.createElementNS(ns,'path');mp.setAttribute('d','M0,0 L6,3 L0,6 Z');mp.setAttribute('fill','#b9ad9b');
-    m.appendChild(mp);defs.appendChild(m);svg.appendChild(defs);
-
-    mk('circle',{cx:cx,cy:cy,r:R,fill:'none',stroke:LINE,'stroke-width':1.5});
-    mk('circle',{cx:cx,cy:cy,r:62,fill:CARD,stroke:LINE});
-    var ct=document.createElementNS(ns,'text');
-    ct.setAttribute('x',cx);ct.setAttribute('y',cy-2);ct.setAttribute('text-anchor','middle');
-    ct.setAttribute('fill',INK);ct.setAttribute('font-size','18');ct.setAttribute('font-weight','700');
-    ct.textContent='循环';svg.appendChild(ct);
-    var ct2=document.createElementNS(ns,'text');
-    ct2.setAttribute('x',cx);ct2.setAttribute('y',cy+20);ct2.setAttribute('text-anchor','middle');
-    ct2.setAttribute('fill',MUT);ct2.setAttribute('font-size','12');ct2.textContent='追 — 逃';svg.appendChild(ct2);
-
-    var pos=[];
-    for(var i=0;i<6;i++){
-      var a=-Math.PI/2 + i*Math.PI/3;
-      pos.push([cx+Math.cos(a)*NR, cy+Math.sin(a)*NR]);
-    }
-    for(var i=0;i<6;i++){
-      var a1=-Math.PI/2 + i*Math.PI/3 + 0.3;
-      var a2=-Math.PI/2 + (i+1)*Math.PI/3 - 0.3;
-      var r=R+7;
-      var x1=cx+Math.cos(a1)*r, y1=cy+Math.sin(a1)*r;
-      var x2=cx+Math.cos(a2)*r, y2=cy+Math.sin(a2)*r;
-      var path=document.createElementNS(ns,'path');
-      path.setAttribute('d','M '+x1+' '+y1+' A '+r+' '+r+' 0 0 1 '+x2+' '+y2);
-      path.setAttribute('fill','none');path.setAttribute('stroke','#b9ad9b');path.setAttribute('stroke-width','1.5');
-      path.setAttribute('marker-end','url(#arr)');svg.appendChild(path);
-    }
-    var nodes=[];
-    var short=['需要确认','我忙 / 累','怕被丢下','我更想退','退到墙角','你回来求和'];
-    function show(i){
-      var s=steps[i];
-      detail.innerHTML='<div class="step">第 '+(i+1)+' 步 / 共 6 步</div><h3>'+s.t+'</h3><p>'+s.p+'</p><div class="try"><b>这时可以</b>'+s.try+'</div><div class="who">'+s.who+'</div>';
-      nodes.forEach(function(n,j){
-        n.c.setAttribute('stroke', j===i ? ACC : '#cfc4b3');
-        n.c.setAttribute('stroke-width', j===i ? 2 : 1);
-        n.c.setAttribute('fill', j===i ? ACC : CARD);
-        n.t.setAttribute('fill', j===i ? '#ffffff' : MUT);
-      });
-    }
-    steps.forEach(function(s,i){
-      var g=document.createElementNS(ns,'g');
-      g.style.cursor='pointer';
-      g.setAttribute('tabindex','0');
-      g.setAttribute('role','button');
-      g.setAttribute('aria-label','第'+(i+1)+'步：'+s.t);
-      var c=document.createElementNS(ns,'circle');
-      c.setAttribute('cx',pos[i][0]);c.setAttribute('cy',pos[i][1]);c.setAttribute('r',24);
-      c.setAttribute('fill',CARD);c.setAttribute('stroke','#cfc4b3');c.setAttribute('stroke-width','1');
-      g.appendChild(c);
-      var t=document.createElementNS(ns,'text');
-      t.setAttribute('x',pos[i][0]);t.setAttribute('y',pos[i][1]+5);t.setAttribute('text-anchor','middle');
-      t.setAttribute('fill',MUT);t.setAttribute('font-size','14');t.setAttribute('font-weight','500');t.textContent=String(i+1);
-      g.appendChild(t);
-      var lbl=document.createElementNS(ns,'text');
-      lbl.setAttribute('x',pos[i][0]);
-      lbl.setAttribute('y',pos[i][1] + (pos[i][1] < cy ? -34 : 42));
-      lbl.setAttribute('text-anchor','middle');lbl.setAttribute('fill',MUT);lbl.setAttribute('font-size','12');
-      lbl.textContent=short[i];g.appendChild(lbl);
-      g.addEventListener('click',function(){show(i)});
-      g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}});
-      nodes.push({g:g,c:c,t:t});
-      svg.appendChild(g);
-    });
-    box.appendChild(svg);
-    show(0);
-  })();
-
-  /* 约定 */
-  (function(){
-    var boxes=document.querySelectorAll('#pact input[type=checkbox]');
-    boxes.forEach(function(b){
-      var v=load('us-pact-'+b.dataset.k);
-      if(v==='1') b.checked=true;
-      b.addEventListener('change',function(){
-        save('us-pact-'+b.dataset.k, b.checked?'1':'0');
-      });
+    var pact=document.getElementById('pact');
+    if(!pact) return;
+    pact.querySelectorAll('input[type=checkbox]').forEach(function(cb){
+      var k='book2_'+cb.dataset.k;
+      if(load(k)==='1') cb.checked=true;
+      cb.addEventListener('change',function(){ save(k, cb.checked?'1':'0'); });
     });
   })();
 
-  /* 每周小会 */
+  /* 道歉卡 */
   (function(){
-    var out=document.getElementById('mOut');
-    document.getElementById('mGen').addEventListener('click',function(){
-      var v=['m1','m2','m3','m4'].map(function(id){return document.getElementById(id).value.trim()});
-      var lines=['【本周小会 · '+new Date().toLocaleDateString('zh-CN')+'】',
-        '1. 这周让我觉得被爱的事：'+(v[0]||'（未填）'),
-        '2. 这周让我不太舒服的一刻：'+(v[1]||'（未填）'),
-        '3. 下周我能做的一件小事：'+(v[2]||'（未填）'),
-        '4. 下周想一起做的一件事：'+(v[3]||'（未填）')];
-      out.textContent=lines.join('\n'); out.classList.add('show');
+    var out=document.getElementById('aOut');
+    document.getElementById('aGen').addEventListener('click',function(){
+      var v=['a1','a2','a3'].map(function(id){return document.getElementById(id).value.trim()});
+      out.textContent=v.join('\n\n'); out.classList.add('show');
     });
-    document.getElementById('mCopy').addEventListener('click',function(){copyText(out.textContent,this)});
+    document.getElementById('aCopy').addEventListener('click',function(){copyText(out.textContent,this)});
   })();
 
   /* 暂停卡 + 计时 */
@@ -908,22 +705,6 @@ details.res .body a{word-break:break-all}
     document.getElementById('tReset').addEventListener('click',resetTimer);
     render(); paint();
   })();
-
-  /* 修复对话 */
-  (function(){
-    var out=document.getElementById('rOut');
-    document.getElementById('rGen').addEventListener('click',function(){
-      var v=['r1','r2','r3','r4'].map(function(id){return document.getElementById(id).value.trim()});
-      var lines=['【修复对话】',
-        '1. 我刚才哪里让你难受：'+(v[0]||'（未填）'),
-        '2. 我听懂你怕的是：'+(v[1]||'（未填）'),
-        '3. 下一次我可以做的一件小事：'+(v[2]||'（未填）'),
-        '4. 如果我做不到，我会提前说：'+(v[3]||'（未填）')];
-      out.textContent=lines.join('\n'); out.classList.add('show');
-    });
-    document.getElementById('rCopy').addEventListener('click',function(){copyText(out.textContent,this)});
-  })();
-
 })();
 </script>
 </body>
