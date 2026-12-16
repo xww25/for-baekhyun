@@ -4,7 +4,6 @@
 
 - 在线看：https://xww25.github.io/for-baekhyun/
 - 单文件 HTML：`index.html`（离线可打开，无外链资源）
-- 技术复盘（独立页）：`billion-context.html`
 
 内容：两个人的循环、双人画像、水面上下、六个坑、做到过的、六条约定、每周十分钟小会、暂停卡 + 修复对话、DBT 六张卡、四周计划、研究出处。
 
